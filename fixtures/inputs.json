@@ -1,0 +1,79 @@
+{
+  "units": {
+    "g": 10,
+    "dg": 1
+  },
+  "targets": {
+    "small": {
+      "bits": 16,
+      "registers": 3,
+      "ops": [
+        "load",
+        "const",
+        "add",
+        "sub",
+        "mul",
+        "trunc_div",
+        "branch",
+        "return"
+      ],
+      "wrap": true
+    },
+    "large": {
+      "bits": 32,
+      "registers": 6,
+      "ops": [
+        "load",
+        "const",
+        "add",
+        "sub",
+        "mul",
+        "trunc_div",
+        "branch",
+        "return",
+        "rem"
+      ],
+      "wrap": true
+    }
+  },
+  "samples": [
+    {
+      "bag": "P1",
+      "gross": 500,
+      "tare": 5,
+      "bias": -4
+    },
+    {
+      "bag": "P2",
+      "gross": 32000,
+      "tare": 5,
+      "bias": 4
+    },
+    {
+      "bag": "P3",
+      "gross": 4,
+      "tare": 5,
+      "bias": -4
+    },
+    {
+      "bag": "P4",
+      "gross": 34000,
+      "tare": 1,
+      "bias": 2
+    },
+    {
+      "bag": "P5",
+      "gross": 505,
+      "tare": 10,
+      "bias": 4
+    }
+  ],
+  "device_returns": [
+    {
+      "bag": "P3",
+      "program": "small/shift-A",
+      "result": "ok",
+      "net": 32767
+    }
+  ]
+}
