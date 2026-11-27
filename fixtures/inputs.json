@@ -66,6 +66,18 @@
       "gross": 505,
       "tare": 10,
       "bias": 4
+    },
+    {
+      "bag": "P6",
+      "gross": 500,
+      "tare": 5,
+      "bias": 5
+    },
+    {
+      "bag": "P7",
+      "gross": 501,
+      "tare": 5,
+      "bias": 5
     }
   ],
   "device_returns": [

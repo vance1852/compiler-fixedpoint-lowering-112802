@@ -1,6 +1,6 @@
 input gross : g in 0..32000
 input tare : g in 0..1800
-input bias : dg in -4..4
+input bias : dg in -5..5
 net := round(gross - tare + bias, g, ties_even)
 if gross < tare then reject "negative"
 if net < 495 g then reweigh "under"
